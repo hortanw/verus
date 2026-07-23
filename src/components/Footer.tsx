@@ -1,4 +1,7 @@
-import { Instagram, Mail, MessageCircle } from "lucide-react";
+import { Instagram, Mail } from "lucide-react";
+
+const footerDescription =
+  "Assessoria de crescimento digital. Marketing, automações e inteligência artificial para empresas que querem escalar com previsibilidade.";
 
 export function Footer() {
   return (
@@ -7,26 +10,46 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-12">
           <div className="md:col-span-2">
             <div className="font-display font-bold text-2xl tracking-tight">VERUS</div>
-            <p className="mt-4 text-muted-foreground max-w-md">
-              Assessoria de crescimento digital. Marketing, automações e inteligência
-              artificial para empresas que querem escalar com previsibilidade.
-            </p>
+            <p className="mt-4 text-muted-foreground max-w-md">{footerDescription}</p>
           </div>
 
           <div>
-            <div className="text-xs uppercase tracking-[0.2em] text-primary font-medium">Navegação</div>
+            <div className="text-xs uppercase tracking-[0.2em] text-primary font-medium">
+              Navegação
+            </div>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-              <li><a className="hover:text-foreground transition" href="#sobre">Sobre</a></li>
-              <li><a className="hover:text-foreground transition" href="#servicos">Serviços</a></li>
-              <li><a className="hover:text-foreground transition" href="#ia">IA & Automações</a></li>
-              <li><a className="hover:text-foreground transition" href="#resultados">Resultados</a></li>
+              <li>
+                <a className="hover:text-foreground transition" href="#sobre">
+                  Sobre
+                </a>
+              </li>
+              <li>
+                <a className="hover:text-foreground transition" href="#servicos">
+                  Serviços
+                </a>
+              </li>
+              <li>
+                <a className="hover:text-foreground transition" href="#ia">
+                  IA & Automações
+                </a>
+              </li>
+              <li>
+                <a className="hover:text-foreground transition" href="#resultados">
+                  Resultados
+                </a>
+              </li>
             </ul>
           </div>
 
           <div>
-            <div className="text-xs uppercase tracking-[0.2em] text-primary font-medium">Contato</div>
+            <div className="text-xs uppercase tracking-[0.2em] text-primary font-medium">
+              Contato
+            </div>
             <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
-              <li className="flex items-center gap-2"><Mail className="size-4" /> assessoriaveruss@gmail.com</li>
+              <li className="flex items-center gap-2">
+                <Mail className="size-4" />
+                assessoriaveruss@gmail.com
+              </li>
             </ul>
             <div className="mt-5 flex gap-2">
               <a
